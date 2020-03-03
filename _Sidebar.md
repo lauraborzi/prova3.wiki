@@ -1,0 +1,5 @@
+* [[ Home ]]
+* [[ Installazione ]]
+  * [[Prima di iniziare | Installazione#Prima-di-iniziare]]
+  * [[Primo Metodo | Installazione#Primo-Metodo]]
+  * [[Secondo Metodo | Installazione#Secondo-Metodo]]
